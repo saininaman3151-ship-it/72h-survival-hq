@@ -8,3 +8,10 @@ services:
       - type: rewrite
         source: /*
         destination: /dashboard.html
+    headers:
+      - path: /*
+        name: X-Frame-Options
+        value: SAMEORIGIN
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
