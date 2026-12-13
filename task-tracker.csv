@@ -1,0 +1,11 @@
+Name,Notes,Status,Priority,Due
+Task 1,Open dashboard - http://localhost:8000,Done,High,Now
+Task 2,Create Upwork account (if not exists),Todo,High,1h
+Task 3,Post Fiverr gig (follow fiverr-gig.txt),Todo,High,2h
+Task 4,Apply to 3 Upwork jobs,Todo,High,3h
+Task 5,Send 20 DMs,Todo,Medium,6h
+Task 6,Follow up on 6h replies,Todo,Medium,12h
+Task 7,Follow up on 24h replies,Todo,Medium,30h
+Task 8,Close first deal,Todo,High,36h
+Task 9,Deliver first project,Todo,High,48h
+Task 10,Post gofundme,Todo,Medium,48h

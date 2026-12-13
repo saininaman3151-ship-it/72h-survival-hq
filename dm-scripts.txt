@@ -1,0 +1,66 @@
+# Direct Message Scripts (English + Hindi)
+
+Use these for WhatsApp, Instagram DMs, LinkedIn messages, and Facebook Messenger.
+
+## English – Generic
+Hi [Name],
+
+I noticed your business [mention specific: restaurant, clinic, store] and wanted to share something valuable.
+
+We help businesses recover up to 30% of missed calls by automatically texting callers when no one answers. This immediately re‑engages them, boosts reviews, and increases bookings.
+
+I can set it up for you in 48 hours. The one‑time cost is $750 (or ₹62,000). Would you like to see a 2‑minute demo?
+
+Let me know!
+
+Best,
+[Your Name]
+
+## English – Short
+Hi [Name],
+
+I help businesses turn missed calls into paying customers. 48‑hour setup, $750. Interested? I'll send a quick video.
+
+## Hindi (Roman)
+Hi [Name],
+
+Aapke business ke liye ek automated system hai jo missed callers ko turant SMS bhejta hai aur unhe wapis le aata hai. Isse bookings badh jaati hain aur reviews milte hain.
+
+Mai aapko 48 ghante mein set up kar sakta hoon, ek baar ka ₹62,000. Kya aap demo dekhna pasand karenge?
+
+Dhanyawad.
+
+## Hindi (Devanagari) – optional
+Hi [Name],
+
+आपके बिज़नेस के लिए एक ऑटोमेटेड सिस्टम है जो मिस्ड कॉलर्स को तुरंत SMS भेजता है और उन्हें वापस ले आता है। इससे बुकिंग बढ़ जाती है और रिव्यू मिलते हैं।
+
+मैं आपको 48 घंटे में सेट अप कर सकता हूं, एक बार का ₹62,000। क्या आप डेमो देखना पसंद करेंगे?
+
+धन्यवाद।
+
+## LinkedIn
+Hi [First Name],
+
+I saw you're a [job title] at [company]. We've helped similar businesses recover missed calls and improve customer engagement. Our system automates follow‑up texts and review requests, often boosting bookings by 20‑30%.
+
+Would you be open to a quick chat? I can show you a case study.
+
+Best,
+[Your Name]
+
+## Follow‑up (After 6h)
+Hi [Name],
+
+Just circling back. Did you get a chance to see my message about recovering missed calls? I'd love to show you how easy it is to set up.
+
+## Follow‑up (After 24h)
+Hi [Name],
+
+I understand you're busy. This system works in 48 hours and costs only $750. If you'd like a free audit of how many leads you're losing, reply "Audit" and I'll do it for free.
+
+Let me know!
+
+## Call‑to‑Action
+- Ask them to reply with "Yes" for demo.
+- Or send a payment link directly: [your payment link].

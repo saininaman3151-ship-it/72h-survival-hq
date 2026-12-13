@@ -1,0 +1,13 @@
+[1] "Hi [Client Name], I noticed your restaurant and wanted to flag something: most local eateries lose 20-30% of phone orders because calls go unanswered. I've built a 48-hour Missed Call Recovery System that automatically texts every missed caller within 60 seconds, sends your menu/booking link, and follows up with a review request. I can set this up for your restaurant for $750 one-time (includes 14 days support). Want a 2-minute demo video? Best, [Your Name]"
+
+[2] "Hi [Client Name], dental and medical clinics lose a significant portion of new patient inquiries when calls go to voicemail. One missed call = one lost patient worth hundreds (or thousands) over their lifetime. Our system automatically texts missed callers within 1 minute with a booking link, sends review requests after appointments, and reactivates dormant patients with a special offer. Setup: 48 hours. Price: $750 one-time (includes 14 days support). I'd love to show you a quick demo. Are you open to a short message exchange this week? Best, [Your Name]"
+
+[2] "Hi [Client Name], I can set up an automated missed-call recovery system for your business in 48 hours — texts every missed caller with your booking link and a limited-time offer. Result: more appointments, more Google reviews, less wasted marketing spend. Setup: 48 hours. Price: $750 one-time (includes 14 days support). Want to see how it looks? I can send a 2-minute demo. Best, [Your Name]"
+
+[3] "Hi [Client Name], I can set up an automated missed-call recovery system for your business in 48 hours — texts every missed caller with your booking link and a limited-time offer. Result: more appointments, more Google reviews, less wasted marketing spend. Setup: 48 hours. Price: $750 one-time. 14-day support included. Interested? Reply 'Demo' and I'll send a walkthrough video."
+
+[3] "Hi [Client Name], I help businesses turn missed calls into paying customers. 48-hour setup, $750 one-time (₹62,000). Demo video available on request. Interested?"
+
+[3] "Hi [Client Name], I help businesses turn missed calls into paying customers. 48-hour setup, $750 one-time (₹62,000). Demo video available on request. Interested?"
+
+[3] "Hi [Client Name], I help businesses turn missed calls into paying customers. 48-hour setup, $750 one-time (₹62,000). Demo video available on request. Interested?"
