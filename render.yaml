@@ -6,6 +6,9 @@ services:
     staticPublishPath: .
     routes:
       - type: rewrite
+        source: /send-interface.html
+        destination: /send-interface.html
+      - type: rewrite
         source: /*
         destination: /dashboard.html
     headers:
